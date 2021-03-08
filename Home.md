@@ -1,10 +1,10 @@
 ## Game Information
-# Title: Sneaky Snake
-# Genre: Arcade Stealth Game
-# Platform: PC
-Setting: Medieval/Fantasy World
-# Plays like: Metal Gear Solid meets Super Meat Boy
-# 2.5D Game: 3D assets in a top-down view
+**Title**: Sneaky Snake
+**Genre**: Arcade Stealth Game
+**Platform**: PC
+**Setting**: Medieval/Fantasy World
+**Plays like**: Metal Gear Solid meets Super Meat Boy
+**2.5D Game**: 3D assets in a top-down view
 
 ## Game Summary
 
